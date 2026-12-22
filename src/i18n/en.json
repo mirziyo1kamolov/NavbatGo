@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "home": "Home",
+    "organizations": "Organizations",
+    "services": "Services",
+    "howItWorks": "How It Works",
+    "myQueue": "My Queue",
+    "help": "Help",
+    "getQueue": "Get a Queue Number",
+    "search": "Search"
+  },
+  "hero": {
+    "title": "Don't wait in line — live your life!",
+    "subtitle": "With NAVBATGO book online appointments at hospitals, banks, government offices and other services.",
+    "searchPlaceholder": "Search organization or service...",
+    "region": "Region",
+    "city": "City",
+    "bookNow": "Get Queue Number",
+    "explore": "Explore Organizations"
+  },
+  "stats": {
+    "organizations": "Organizations",
+    "branches": "Branches",
+    "todayAppointments": "Today's Appointments",
+    "activeQueues": "Active Queues",
+    "completed": "Completed"
+  },
+  "featured": {
+    "title": "Featured Organizations",
+    "viewAll": "View All",
+    "viewDetails": "View Details",
+    "available": "Accepting",
+    "closed": "Closed"
+  },
+  "categories": {
+    "hospitals": "Hospitals & Clinics",
+    "labs": "Medical Laboratories",
+    "government": "Government Services",
+    "banks": "Banks",
+    "insurance": "Insurance Companies",
+    "beauty": "Beauty Salons",
+    "barbershops": "Barbershops",
+    "auto": "Auto Services",
+    "education": "Educational Centers",
+    "dental": "Dental Clinics",
+    "veterinary": "Veterinary Clinics",
+    "repair": "Repair Services",
+    "consulting": "Consulting Centers",
+    "other": "Other"
+  },
+  "booking": {
+    "title": "Book Appointment",
+    "step1": "Organization",
+    "step2": "Branch",
+    "step3": "Service",
+    "step4": "Date",
+    "step5": "Time",
+    "step6": "Details",
+    "step7": "Confirm",
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "note": "Additional Note",
+    "confirm": "Confirm Booking",
+    "success": "Booking confirmed successfully!",
+    "queueNumber": "Queue Number",
+    "reference": "Booking Reference",
+    "downloadTicket": "Download Ticket",
+    "track": "Track"
+  },
+  "queue": {
+    "yourNumber": "Your Number",
+    "currentlyServing": "Currently Serving",
+    "peopleAhead": "People Ahead",
+    "estimatedWait": "Estimated Wait",
+    "status": {
+      "reserved": "Reserved",
+      "waiting": "Waiting",
+      "approaching": "Approaching",
+      "called": "Called",
+      "serving": "Serving",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "noShow": "No-show"
+    },
+    "cancel": "Cancel",
+    "reschedule": "Reschedule"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "next": "Next",
+    "close": "Close",
+    "search": "Search",
+    "filter": "Filter",
+    "noResults": "No results found",
+    "minutes": "minutes",
+    "hours": "hours"
+  },
+  "footer": {
+    "slogan": "Don't wait in line — value your time!",
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

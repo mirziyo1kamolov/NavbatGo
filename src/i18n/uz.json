@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "home": "Bosh sahifa",
+    "organizations": "Tashkilotlar",
+    "services": "Xizmatlar",
+    "howItWorks": "Qanday ishlaydi",
+    "myQueue": "Mening navbatim",
+    "help": "Yordam",
+    "getQueue": "Navbat olish",
+    "search": "Qidirish"
+  },
+  "hero": {
+    "title": "Navbat kutishga emas, hayotga vaqt ajrating!",
+    "subtitle": "NAVBATGO orqali shifoxona, bank, davlat idorasi va boshqa xizmatlardan onlayn navbat oling.",
+    "searchPlaceholder": "Tashkilot yoki xizmat nomini qidiring...",
+    "region": "Viloyat",
+    "city": "Shahar",
+    "bookNow": "Navbat olish",
+    "explore": "Tashkilotlarni ko'rish"
+  },
+  "stats": {
+    "organizations": "Tashkilotlar",
+    "branches": "Filiallar",
+    "todayAppointments": "Bugungi navbatlar",
+    "activeQueues": "Faol navbatlar",
+    "completed": "Yakunlangan"
+  },
+  "featured": {
+    "title": "Mashhur tashkilotlar",
+    "viewAll": "Barchasini ko'rish",
+    "viewDetails": "Batafsil",
+    "available": "Navbat ochiq",
+    "closed": "Yopiq"
+  },
+  "categories": {
+    "hospitals": "Shifoxonalar va klinikalar",
+    "labs": "Tibbiy laboratoriyalar",
+    "government": "Davlat xizmatlari",
+    "banks": "Banklar",
+    "insurance": "Sug'urta kompaniyalari",
+    "beauty": "Go'zallik salonlari",
+    "barbershops": "Sartaroshxonalar",
+    "auto": "Avto xizmatlar",
+    "education": "Ta'lim markazlari",
+    "dental": "Stomatologiya",
+    "veterinary": "Veterinariya",
+    "repair": "Ta'mirlash xizmatlari",
+    "consulting": "Konsalting",
+    "other": "Boshqa"
+  },
+  "booking": {
+    "title": "Navbat olish",
+    "step1": "Tashkilot",
+    "step2": "Filial",
+    "step3": "Xizmat",
+    "step4": "Sana",
+    "step5": "Vaqt",
+    "step6": "Ma'lumotlar",
+    "step7": "Tasdiqlash",
+    "fullName": "To'liq ism",
+    "phone": "Telefon raqami",
+    "note": "Qo'shimcha izoh",
+    "confirm": "Tasdiqlash",
+    "success": "Navbat muvaffaqiyatli band qilindi!",
+    "queueNumber": "Navbat raqami",
+    "reference": "Buyurtma kodi",
+    "downloadTicket": "Chipta yuklab olish",
+    "track": "Kuzatish"
+  },
+  "queue": {
+    "yourNumber": "Sizning raqamingiz",
+    "currentlyServing": "Hozir xizmat ko'rsatilmoqda",
+    "peopleAhead": "Oldinda",
+    "estimatedWait": "Taxminiy kutish vaqti",
+    "status": {
+      "reserved": "Band qilingan",
+      "waiting": "Kutilmoqda",
+      "approaching": "Yaqinlashmoqda",
+      "called": "Chaqirilgan",
+      "serving": "Xizmat ko'rsatilmoqda",
+      "completed": "Yakunlangan",
+      "cancelled": "Bekor qilingan",
+      "noShow": "Kelmagan"
+    },
+    "cancel": "Bekor qilish",
+    "reschedule": "Qayta rejalashtirish"
+  },
+  "common": {
+    "loading": "Yuklanmoqda...",
+    "error": "Xatolik yuz berdi",
+    "retry": "Qayta urinish",
+    "save": "Saqlash",
+    "cancel": "Bekor qilish",
+    "back": "Orqaga",
+    "next": "Keyingi",
+    "close": "Yopish",
+    "search": "Qidirish",
+    "filter": "Filtrlash",
+    "noResults": "Natija topilmadi",
+    "minutes": "daqiqa",
+    "hours": "soat"
+  },
+  "footer": {
+    "slogan": "Navbat kutmang — vaqtingizni qadrlang!",
+    "rights": "Barcha huquqlar himoyalangan",
+    "privacy": "Maxfiylik siyosati",
+    "terms": "Foydalanish shartlari"
+  }
+}
